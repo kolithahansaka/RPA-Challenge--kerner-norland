@@ -1,0 +1,14 @@
+﻿{
+  "Name": "RPA Challenge",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "1EnTjn_-VEqtE0r98hR3nA",
+  "Reference": "Pc0Y-cbjFEG85wVABLtlJQ/1EnTjn_-VEqtE0r98hR3nA",
+  "ParentRef": "Pc0Y-cbjFEG85wVABLtlJQ/C1Ya5dCUWkCfdrf4WSqgvA",
+  "Created": "2025-08-19T07:01:23.467283Z",
+  "Updated": "2025-08-19T07:01:23.467283Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

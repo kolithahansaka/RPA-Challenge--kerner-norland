@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ENb-VqZFx0WEo1QgehbHtg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="view.officeapps.live.com/op/view.aspx" DesignTimeRectangle="999, 115, 135, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='challenge.xlsx - Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Infobar Container' role='grouping' /&gt;&lt;ctrl name='Download file' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='challenge.xlsx - Microsoft Edge' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Infobar Container' role='grouping' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Download file' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Download file' /&gt;" Guid="0c87b8b2-ccc3-4725-908b-1c06f201fb9e" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='challenge.xlsx and 2 more pages - Work - Microsoft​ Edge' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="14, 102, 1909, 55" FuzzySelectorArgument="&lt;ctrl name='challenge.xlsx - Microsoft Edge' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Infobar Container' role='grouping' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl role='pane' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='We’ve opened your file for quick and easy viewing right in Microsoft Edge. Choose Download file if you want to use it later.' /&gt;" Guid="734ca000-7e5b-4b76-8938-b04aee2ff408" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fbe0d6e5cacd411da28a663d952daa16.png" xmlns="">0Xq_vj_CabUOj-o5VnKuhDA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

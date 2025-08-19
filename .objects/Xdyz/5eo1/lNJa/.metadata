@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge challenge.xlsx",
+  "Type": "Screen",
+  "Id": "lNJai8mErE6X83ZjnTThgg",
+  "Reference": "Pc0Y-cbjFEG85wVABLtlJQ/lNJai8mErE6X83ZjnTThgg",
+  "ParentRef": "Pc0Y-cbjFEG85wVABLtlJQ/5eo1s0xavE2rtgrK-8RJVA",
+  "Created": "2025-08-19T11:13:53.5656938Z",
+  "Updated": "2025-08-19T11:13:53.5656938Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

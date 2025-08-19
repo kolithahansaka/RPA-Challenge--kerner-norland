@@ -1,0 +1,133 @@
+Processing started on machine: DevBot-21
+[02:35:39 AM] RPA Challenge Process has been initiated. Successflly Read Config File.
+[02:35:40 AM] Opening RPA Challenge Website
+[02:35:47 AM] Check whether the RPA Challenge website has opened successfully or not.
+[02:35:48 AM] RPA Challenge website Successfuly Opened. Initiate to Download Excel File
+[02:35:48 AM] Challenge Excel file Not Available. Need to Download
+[02:36:07 AM] Successfully Downloaded Excel File  : C:\Users\MH-OM-DEV2\Documents\UiPath\RPA Challenge\Data\Input\challenge.xlsx
+[02:36:07 AM] Initiate to Add RPA Challenge Data to Que
+[02:36:08 AM] There are no Remaining Data in Que. Adding Que Items..
+[02:36:09 AM] Successfully Uploaded Challenge Data to Que
+[02:36:09 AM] Get the transaction item..
+[02:36:09 AM] Processing TransactionNumber : 1
+[02:36:09 AM] Initiate Filling Forms in RPA Challenge
+[02:36:11 AM] Successfully Clicked Start and Began to Submit
+[02:36:12 AM] Successfully Typed First Name : John
+[02:36:14 AM] Successfully Typed Last Name : Smith
+[02:36:16 AM] Successfully Typed Company Name : IT Solutions
+[02:36:17 AM] Successfully Typed Role in Company : Analyst
+[02:36:18 AM] Successfully Typed Address : 98 North Road
+[02:36:19 AM] Successfully Typed Email : jsmith@itsolutions.co.uk
+[02:36:20 AM] Successfully Typed Phone Number : 40716543298
+[02:36:21 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:36:21 AM] Get the transaction item..
+[02:36:21 AM] Processing TransactionNumber : 2
+[02:36:21 AM] Initiate Filling Forms in RPA Challenge
+[02:36:22 AM] Successfully Clicked Start and Began to Submit
+[02:36:23 AM] Successfully Typed First Name : Jane
+[02:36:25 AM] Successfully Typed Last Name : Dorsey
+[02:36:26 AM] Successfully Typed Company Name : MediCare
+[02:36:27 AM] Successfully Typed Role in Company : Medical Engineer
+[02:36:29 AM] Successfully Typed Address : 11 Crown Street
+[02:36:30 AM] Successfully Typed Email : jdorsey@mc.com
+[02:36:31 AM] Successfully Typed Phone Number : 40791345621
+[02:36:31 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:36:32 AM] Get the transaction item..
+[02:36:32 AM] Processing TransactionNumber : 3
+[02:36:32 AM] Initiate Filling Forms in RPA Challenge
+[02:36:33 AM] Successfully Clicked Start and Began to Submit
+[02:36:34 AM] Successfully Typed First Name : Albert
+[02:36:36 AM] Successfully Typed Last Name : Kipling
+[02:36:37 AM] Successfully Typed Company Name : Waterfront
+[02:36:38 AM] Successfully Typed Role in Company : Accountant
+[02:36:39 AM] Successfully Typed Address : 22 Guild Street
+[02:36:40 AM] Successfully Typed Email : kipling@waterfront.com
+[02:36:41 AM] Successfully Typed Phone Number : 40735416854
+[02:36:42 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:36:42 AM] Get the transaction item..
+[02:36:42 AM] Processing TransactionNumber : 4
+[02:36:42 AM] Initiate Filling Forms in RPA Challenge
+[02:36:43 AM] Successfully Clicked Start and Began to Submit
+[02:36:44 AM] Successfully Typed First Name : Michael
+[02:36:46 AM] Successfully Typed Last Name : Robertson
+[02:36:47 AM] Successfully Typed Company Name : MediCare
+[02:36:49 AM] Successfully Typed Role in Company : IT Specialist
+[02:36:50 AM] Successfully Typed Address : 17 Farburn Terrace
+[02:36:51 AM] Successfully Typed Email : mrobertson@mc.com
+[02:36:52 AM] Successfully Typed Phone Number : 40733652145
+[02:36:52 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:36:53 AM] Get the transaction item..
+[02:36:53 AM] Processing TransactionNumber : 5
+[02:36:53 AM] Initiate Filling Forms in RPA Challenge
+[02:36:54 AM] Successfully Clicked Start and Began to Submit
+[02:36:55 AM] Successfully Typed First Name : Doug
+[02:36:57 AM] Successfully Typed Last Name : Derrick
+[02:36:58 AM] Successfully Typed Company Name : Timepath Inc.
+[02:36:59 AM] Successfully Typed Role in Company : Analyst
+[02:37:00 AM] Successfully Typed Address : 99 Shire Oak Road
+[02:37:01 AM] Successfully Typed Email : dderrick@timepath.co.uk
+[02:37:02 AM] Successfully Typed Phone Number : 40799885412
+[02:37:03 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:37:03 AM] Get the transaction item..
+[02:37:03 AM] Processing TransactionNumber : 6
+[02:37:03 AM] Initiate Filling Forms in RPA Challenge
+[02:37:04 AM] Successfully Clicked Start and Began to Submit
+[02:37:05 AM] Successfully Typed First Name : Jessie
+[02:37:07 AM] Successfully Typed Last Name : Marlowe
+[02:37:08 AM] Successfully Typed Company Name : Aperture Inc.
+[02:37:09 AM] Successfully Typed Role in Company : Scientist
+[02:37:11 AM] Successfully Typed Address : 27 Cheshire Street
+[02:37:12 AM] Successfully Typed Email : jmarlowe@aperture.us
+[02:37:13 AM] Successfully Typed Phone Number : 40733154268
+[02:37:13 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:37:14 AM] Get the transaction item..
+[02:37:14 AM] Processing TransactionNumber : 7
+[02:37:14 AM] Initiate Filling Forms in RPA Challenge
+[02:37:15 AM] Successfully Clicked Start and Began to Submit
+[02:37:16 AM] Successfully Typed First Name : Stan
+[02:37:18 AM] Successfully Typed Last Name : Hamm
+[02:37:19 AM] Successfully Typed Company Name : Sugarwell
+[02:37:20 AM] Successfully Typed Role in Company : Advisor
+[02:37:21 AM] Successfully Typed Address : 10 Dam Road
+[02:37:22 AM] Successfully Typed Email : shamm@sugarwell.org
+[02:37:23 AM] Successfully Typed Phone Number : 40712462257
+[02:37:24 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:37:24 AM] Get the transaction item..
+[02:37:24 AM] Processing TransactionNumber : 8
+[02:37:24 AM] Initiate Filling Forms in RPA Challenge
+[02:37:25 AM] Successfully Clicked Start and Began to Submit
+[02:37:26 AM] Successfully Typed First Name : Michelle
+[02:37:28 AM] Successfully Typed Last Name : Norton
+[02:37:29 AM] Successfully Typed Company Name : Aperture Inc.
+[02:37:30 AM] Successfully Typed Role in Company : Scientist
+[02:37:31 AM] Successfully Typed Address : 13 White Rabbit Street
+[02:37:32 AM] Successfully Typed Email : mnorton@aperture.us
+[02:37:33 AM] Successfully Typed Phone Number : 40731254562
+[02:37:34 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:37:34 AM] Get the transaction item..
+[02:37:34 AM] Processing TransactionNumber : 9
+[02:37:34 AM] Initiate Filling Forms in RPA Challenge
+[02:37:35 AM] Successfully Clicked Start and Began to Submit
+[02:37:36 AM] Successfully Typed First Name : Stacy
+[02:37:38 AM] Successfully Typed Last Name : Shelby
+[02:37:39 AM] Successfully Typed Company Name : TechDev
+[02:37:40 AM] Successfully Typed Role in Company : HR Manager
+[02:37:42 AM] Successfully Typed Address : 19 Pineapple Boulevard
+[02:37:43 AM] Successfully Typed Email : sshelby@techdev.com
+[02:37:44 AM] Successfully Typed Phone Number : 40741785214
+[02:37:44 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:37:45 AM] Get the transaction item..
+[02:37:45 AM] Processing TransactionNumber : 10
+[02:37:45 AM] Initiate Filling Forms in RPA Challenge
+[02:37:46 AM] Successfully Clicked Start and Began to Submit
+[02:37:47 AM] Successfully Typed First Name : Lara
+[02:37:49 AM] Successfully Typed Last Name : Palmer
+[02:37:50 AM] Successfully Typed Company Name : Timepath Inc.
+[02:37:51 AM] Successfully Typed Role in Company : Programmer
+[02:37:52 AM] Successfully Typed Address : 87 Orange Street
+[02:37:53 AM] Successfully Typed Email : lpalmer@timepath.co.uk
+[02:37:54 AM] Successfully Typed Phone Number : 40731653845
+[02:37:55 AM] All details were filled successfully. clicked submit button and Move ino next page
+[02:37:55 AM] Get the transaction item..
+[02:37:55 AM] Initate to Close all Applications
+[02:38:01 AM] RPA Challenge is Not Completed.

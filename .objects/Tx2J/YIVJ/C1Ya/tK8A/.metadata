@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Element 'challenge.xlsx'",
+  "Type": "Element",
+  "Id": "tK8AICZnQUqDOlcB5Ej0rw",
+  "Reference": "Pc0Y-cbjFEG85wVABLtlJQ/tK8AICZnQUqDOlcB5Ej0rw",
+  "ParentRef": "Pc0Y-cbjFEG85wVABLtlJQ/C1Ya5dCUWkCfdrf4WSqgvA",
+  "Created": "2025-08-19T11:33:44.0457881Z",
+  "Updated": "2025-08-19T11:33:44.0457881Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

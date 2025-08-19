@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Save as",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "9PHnQMFilki3geMxyjNqng",
+  "Reference": "Pc0Y-cbjFEG85wVABLtlJQ/9PHnQMFilki3geMxyjNqng",
+  "ParentRef": "Pc0Y-cbjFEG85wVABLtlJQ/C1Ya5dCUWkCfdrf4WSqgvA",
+  "Created": "2025-08-19T11:00:57.5079235Z",
+  "Updated": "2025-08-19T11:00:57.5079235Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

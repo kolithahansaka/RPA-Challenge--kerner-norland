@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Congratulations!",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "UxFF2ZAsL0KP7nUx1A6eSw",
+  "Reference": "Pc0Y-cbjFEG85wVABLtlJQ/UxFF2ZAsL0KP7nUx1A6eSw",
+  "ParentRef": "Pc0Y-cbjFEG85wVABLtlJQ/C1Ya5dCUWkCfdrf4WSqgvA",
+  "Created": "2025-08-19T20:13:47.428062Z",
+  "Updated": "2025-08-19T20:13:47.428062Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

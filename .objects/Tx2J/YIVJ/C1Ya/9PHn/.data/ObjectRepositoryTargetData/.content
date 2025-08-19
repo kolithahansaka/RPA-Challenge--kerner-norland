@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EcFiuO6uIk68o3fKSRl80w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="view.officeapps.live.com/op/view.aspx" CVScreenId="f8204c0c-924d-453b-88ff-5982a759d3f5" CvElementArea="172, 114, 84, 29" CvTextArea="188, 121, 50, 15" CvTextArgument="Save as" CvType="Button" DesignTimeRectangle="173, 115, 81, 27" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Downloads' role='document' /&gt;&lt;ctrl name='What do you want to do with challenge.xlsx? Open Save as Save' role='outline item' /&gt;&lt;ctrl name='Save as' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Downloads' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='What do you want to do with challenge.xlsx? Open Save as Save' role='outline item' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Save as' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Save as' /&gt;" Guid="190fb4ca-bdf9-414a-ba67-69701ac4addd" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' idx='*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f8204c0c-924d-453b-88ff-5982a759d3f5" CvElementArea="94, 114, 70, 29" CvTextArea="110, 121, 38, 17" CvTextArgument="Open" CvType="Button" DesignTimeRectangle="95, 115, 69, 27" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Downloads' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='What do you want to do with challenge.xlsx? Open Save as Save' role='outline item' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Open' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Open' /&gt;" Guid="f106af23-6a36-4167-b176-54930a39e5ce" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4e424c06165f469dcf8047e5139e9039.png" xmlns="">0MCw24-1nYEWggkqPneZYLw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

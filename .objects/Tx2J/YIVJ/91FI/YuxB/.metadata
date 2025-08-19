@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Company Name",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "YuxBE7uju0Wl76hapwXtZQ",
+  "Reference": "Pc0Y-cbjFEG85wVABLtlJQ/YuxBE7uju0Wl76hapwXtZQ",
+  "ParentRef": "Pc0Y-cbjFEG85wVABLtlJQ/91FI1ye7lE21aWHMKLM4gA",
+  "Created": "2025-08-19T14:17:40.156313Z",
+  "Updated": "2025-08-19T14:17:40.156313Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

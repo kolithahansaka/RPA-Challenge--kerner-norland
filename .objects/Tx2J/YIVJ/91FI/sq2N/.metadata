@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Phone Number(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "sq2Nf-FHGEi6zqfNxrH8EA",
+  "Reference": "Pc0Y-cbjFEG85wVABLtlJQ/sq2Nf-FHGEi6zqfNxrH8EA",
+  "ParentRef": "Pc0Y-cbjFEG85wVABLtlJQ/91FI1ye7lE21aWHMKLM4gA",
+  "Created": "2025-08-19T14:28:45.9877421Z",
+  "Updated": "2025-08-19T14:28:45.9877421Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

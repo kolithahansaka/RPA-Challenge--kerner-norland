@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="A_u6Aa57CECR26q7VVnhNw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="view.officeapps.live.com/op/view.aspx" CVScreenId="d89ad638-53be-455f-bb73-b6dcdbe19f82" CvElementArea="997, 112, 140, 35" CvTextArea="1017, 122, 96, 15" CvTextArgument="Download file" CvType="Button" DesignTimeRectangle="999, 115, 135, 30" ElementType="Button" FullSelectorArgument="&lt;ctrl name='challenge.xlsx - Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Infobar Container' role='grouping' /&gt;&lt;ctrl name='Download file' role='push button' /&gt;" Guid="766632fb-da6e-4cd0-8e22-147bf610e9a7" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='challenge.xlsx and 2 more pages - Work - Microsoft​ Edge' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d89ad638-53be-455f-bb73-b6dcdbe19f82" CvTextArea="612, 121, 346, 19" CvTextArgument="Choose Download file if you want to use it later." CvType="Text" DesignTimeRectangle="612, 121, 346, 19" ElementType="Text" Guid="20bb5e9d-f48c-4c3a-9fe6-601a99d15fcb" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0610b717cbe6321447e955291336bfd5.png" xmlns="">0Knktdsv3i0evwySZ92VWPg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
